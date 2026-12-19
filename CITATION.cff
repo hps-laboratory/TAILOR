@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article listed under preferred-citation."
+title: "TAILOR for MATLAB"
+abstract: "Research software for ranking seizure-onset candidates in stereoelectroencephalography (SEEG) with a modified Page-Hinkley statistic and the Seizure Onset Likelihood Index (SOLI)."
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/hps-laboratory/TAILOR"
+authors:
+  - family-names: Hamasaki
+    given-names: Hajime
+  - family-names: Fujiwara
+    given-names: Koichi
+keywords:
+  - epilepsy
+  - SEEG
+  - seizure onset zone
+  - Page-Hinkley
+  - MATLAB
+preferred-citation:
+  type: article
+  status: submitted
+  title: "A Tailor-Made SEEG-Based Algorithm for Quantitative Seizure-Onset Estimation Toward Improved Epilepsy Surgery Planning"
+  journal: "IEEE Transactions on Neural Systems and Rehabilitation Engineering"
+  authors:
+    - family-names: Hamasaki
+      given-names: Hajime
+    - family-names: Fujiwara
+      given-names: Koichi
+    - family-names: Ishizaki
+      given-names: Tomotaka
+    - family-names: Tanei
+      given-names: Takafumi
+    - family-names: Suzuki
+      given-names: Takahiro
+    - family-names: Yamamoto
+      given-names: Shun
+    - family-names: Shinoda
+      given-names: Satoshi
+    - family-names: Saito
+      given-names: Ryuta

@@ -1,0 +1,26 @@
+# MATLAB
+*.asv
+*.m~
+*.mex*
+slprj/
+codegen/
+octave-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Case study downloads and outputs
+casestudy/hup/data/
+casestudy/hup/results/
+
+# Local results and recordings. Never commit patient data.
+*.csv
+*.mat
+*.e
+*.edf
+*.part
+!example/*.edf
+!casestudy/hup/manifest/*.csv
+!casestudy/hup/settings/*.csv
+!casestudy/hup/reference/*.csv
