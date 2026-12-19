@@ -127,6 +127,11 @@ runHUPCaseStudy                                               % all 17 patients,
 
 [casestudy/hup/README.md](casestudy/hup/README.md) describes the cohort selection, the labels, the configurations and the output tables.
 
+## Authors
+
+- Hajime Hamasaki ([@HajimeHamasaki](https://github.com/HajimeHamasaki)), Department of Neurosurgery, Nagoya University Graduate School of Medicine, and Medilux Research Center, Nara Institute of Science and Technology
+- Koichi Fujiwara ([@efuwara](https://github.com/efuwara)), Research Institute for Electronic Science, Hokkaido University, and Medilux Research Center, Nara Institute of Science and Technology
+
 ## How to cite
 
 Please cite the article above when you use TAILOR. `CITATION.cff` contains the citation metadata. The publication details will be updated on acceptance.
